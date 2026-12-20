@@ -48,7 +48,6 @@
 ## 🛠️ Tools I Work With
 <p>
   <img src="https://img.shields.io/badge/Tally-0D47A1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&amp;logo=microsoftexcel&amp;logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=black" />
   <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat-square" />
   <img src="https://img.shields.io/badge/GST%20Portal-FF6F00?style=flat-square" />
