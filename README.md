@@ -63,7 +63,8 @@
 <p>
   <a href="https://www.linkedin.com/in/sankar-ojha-73042417b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
   <a href="mailto:sankarojha1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-  <a href="tel:+919015203945"><img src="https://img.shields.io/badge/Call-%2B91%209015203945-2E7D32?style=for-the-badge&amp;logo=googlephone&amp;logoColor=white" /></a>
+    <a href="https://www.youtube.com/@OjhaAndAssociates"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" /></a>
+<a href="tel:+919015203945"><img src="https://img.shields.io/badge/Call-%2B91%209015203945-2E7D32?style=for-the-badge&amp;logo=googlephone&amp;logoColor=white" /></a>
 </p>
 
 ---
