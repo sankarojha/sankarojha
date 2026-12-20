@@ -57,6 +57,9 @@
   <img src="https://img.shields.io/badge/DGFT%20Portal-283593?style=flat-square" />
   <img src="https://img.shields.io/badge/ICEGATE-00695C?style=flat-square" />
   <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square" />
+<img src="https://img.shields.io/badge/Advanced%20Excel-217346?style=flat-square&amp;logo=microsoftexcel&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Financial%20Modeling-1565C0?style=flat-square" />
+<img src="https://img.shields.io/badge/Data%20Analytics-6A1B9A?style=flat-square" />
 </p>
 
 ## 🤝 Let's Connect
