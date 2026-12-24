@@ -12,6 +12,11 @@
 
 <p align="center"><i>From compliance to strategy — helping businesses run their numbers and operations with confidence.</i></p>
 
+## 📢 Latest updates
+- ▶️ [How to Generate eBRC on the DGFT Portal](https://youtu.be/MCsfHmBHJ1I) (video, sample data)
+- 📅 Compliance Calendar, Dec 2026 and Jan 2027: GST, Income Tax, PF, ESIC due dates
+- 🧾 EPF wage ceiling is now Rs 25,000 (from 17 Sept 2026) and Haryana minimum wages were revised from 1 April 2026. Please confirm details on official portals.
+
 ---
 
 ## 💼 What I Do
